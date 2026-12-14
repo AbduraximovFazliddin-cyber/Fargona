@@ -1,0 +1,6 @@
+{
+  "name": "Farg'ona viloyati mehmonxonalari",
+  "description": "Farg'ona viloyatidagi mehmonxonalar, hududiy statistika va eko-mehmonxonalar standartlari haqida o'zbek tilidagi akademik axborot portali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
