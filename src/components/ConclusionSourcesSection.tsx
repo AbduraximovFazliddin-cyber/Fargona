@@ -6,28 +6,32 @@ export function ConclusionSourcesSection() {
   return (
     <section
       id="xulosa"
-      className="border-t border-[var(--border)] bg-[var(--sand-surface)]/55 py-16 sm:py-20"
+      className="py-16 sm:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Academic Conclusion & Author */}
-          <div className="lg:col-span-6">
-            <p className="text-xs font-medium text-[var(--primary)]">
-              06. Yakuniy tahlil va mualliflik
-            </p>
-            <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-[var(--foreground)] sm:text-4xl">
-              Xulosa va manbalar
-            </h2>
+          <div className="space-y-6 lg:col-span-6">
+            <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-sm backdrop-blur-[2px]">
+              <p className="text-xs font-medium text-[var(--primary)]">
+                06. Yakuniy tahlil va mualliflik
+              </p>
+              <h2 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-[var(--foreground)] sm:text-4xl">
+                Xulosa va manbalar
+              </h2>
 
-            <p className="mt-5 text-base leading-relaxed text-[var(--muted-foreground)]">
-              Farg'ona viloyatida mehmonxona sektorini rivojlantirish hududning
-              tarixiy-madaniy merosi hamda tog'oldi rekreatsion salohiyatini
-              uyg'unlashtirish orqali amalga oshirilmoqda. An'anaviy joylashtirish
-              vositalari bilan bir qatorda energiya tejamkor va ekologik
-              sertifikatlangan eko-mehmonxonalar tarmog'ini kengaytirish
-              mintaqaning xalqaro turizm bozoridagi raqobatbardoshligini
-              oshirishga xizmat qiladi.
-            </p>
+              <p className="mt-5 text-base leading-relaxed text-[var(--foreground)]/90">
+                2025-yil 1-sentabr holatiga ko'ra Farg'ona viloyatida 396 ta
+                joylashtirish vositasi (45 ta mehmonxona, 298 ta oilaviy mehmon uyi,
+                40 ta hostel, 11 ta sanatoriy va 2 ta boshqa obyekt) mavjud bo'lib,
+                shundan 5 tasi 3 yulduzli va 4 tasi 2 yulduzlidir; rasmiy 4*–5* hamda
+                Green Key / Halol sertifikatli mehmonxonalar segmenti esa endi
+                shakllanmoqda. Vazirlar Mahkamasining 312-son qarori asosida xalqaro
+                yashil sertifikatlarning 50 foizini kompensatsiya qilish mexanizmidan
+                foydalanib, Farg'ona, Qo'qon, Marg'ilon va Quvasoy mehmonxonalarida
+                ekologik va Halol standartlarini joriy etish istiqbolli vazifadir.
+              </p>
+            </div>
 
             <Card className="mt-7">
               <CardContent className="p-5">
@@ -53,7 +57,7 @@ export function ConclusionSourcesSection() {
 
           {/* Sources list */}
           <div className="lg:col-span-6">
-            <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-sm">
+            <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-sm backdrop-blur-[2px]">
               <div className="flex items-center gap-2 border-b border-[var(--border)] pb-4">
                 <BookOpen className="h-4 w-4 text-[var(--primary)]" aria-hidden="true" />
                 <h3 className="font-serif text-xl font-semibold text-[var(--foreground)]">

@@ -2,7 +2,7 @@ import { AUTHOR_INFO } from "@/src/data/hotels";
 
 export function Footer() {
   return (
-    <footer className="border-t border-[var(--border)] bg-[var(--background)] py-10">
+    <footer className="border-t border-[var(--border)] bg-[var(--card)] py-10 backdrop-blur-[2px]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
           <div>

@@ -8,8 +8,8 @@ export function OverviewSection() {
   return (
     <section id="umumiy" className="py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-7">
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
+          <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 shadow-sm backdrop-blur-[2px] sm:p-8 lg:col-span-7">
             <p className="text-xs font-medium text-[var(--primary)]">
               01. Umumiy ma'lumot
             </p>
@@ -26,8 +26,8 @@ export function OverviewSection() {
                   key={index}
                   className={
                     index === 0
-                      ? "text-base leading-relaxed text-[var(--foreground)]/90 first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:font-serif first-letter:text-5xl first-letter:font-semibold first-letter:leading-none first-letter:text-[var(--primary)]"
-                      : "text-base leading-relaxed text-[var(--muted-foreground)]"
+                      ? "text-base leading-relaxed text-[var(--foreground)] first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:font-display first-letter:text-5xl first-letter:font-bold first-letter:leading-none first-letter:text-[var(--primary)]"
+                      : "text-base leading-relaxed text-[var(--foreground)]/90"
                   }
                 >
                   {paragraph}
@@ -56,7 +56,7 @@ export function OverviewSection() {
                   </div>
                 )}
               </div>
-              <figcaption className="mt-2.5 text-xs italic text-[var(--muted-foreground)]">
+              <figcaption className="mt-2.5 inline-block rounded-lg border border-[var(--border)] bg-[var(--card)] px-3 py-1.5 text-xs italic text-[var(--muted-foreground)] backdrop-blur-[2px]">
                 1-rasm. Farg'ona viloyati tarixiy shaharlaridagi zamonaviy va milliy me'moriy uslub uyg'unligi.
               </figcaption>
             </figure>
